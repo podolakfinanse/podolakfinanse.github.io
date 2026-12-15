@@ -517,6 +517,11 @@ class Component extends DCLogic {
       'Zgoda RODO': 'Tak',
       botcheck: false
     }, fields);
+    // Tematy oszczędnościowe trafiają też do CRM (kredyty i ubezpieczenia – tylko mail)
+    if (payload['Strona'] === 'Kalkulator oszczędzania' || payload['Temat'] === 'Oszczędności') {
+      const crm = Object.assign({ t: 'pf-www-1' }, payload); delete crm.access_key; delete crm.from_name;
+      try { fetch('https://script.google.com/macros/s/AKfycbyOlJ5vA0sCNpSdtK4d-m728C5N0eK0fcONDp77WNOmyiWuvKEN7eriPLnGy02bGQD7gg/exec', { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(crm) }); } catch (e) {}
+    }
     const live = true;
     fetch('https://api.web3forms.com/submit', {
       method: 'POST',
