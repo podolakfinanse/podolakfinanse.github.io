@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kalkulator oszczędzania długoterminowego – Podolak Finanse</title>
-<meta name="description" content="Zobacz, ile uzbierasz dzięki procentowi składanemu i ile więcej zostanie Ci w kieszeni na IKE lub IKZE. Bezpłatna konsultacja.">
+<title>Kalkulator oszczędzania i procentu składanego (IKE, IKZE) | Podolak Finanse</title>
+<meta name="description" content="Zobacz, ile uzbierasz dzięki procentowi składanemu i ile więcej zostanie Ci w kieszeni na IKE lub IKZE. Bezpłatny kalkulator oszczędzania.">
 <link rel="canonical" href="https://podolakfinanse.com/kalkulator-oszczedzania/">
 <meta name="theme-color" content="#05060C">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pl_PL">
 <meta property="og:site_name" content="Podolak Finanse">
-<meta property="og:title" content="Kalkulator oszczędzania długoterminowego – Podolak Finanse">
-<meta property="og:description" content="Zobacz, ile uzbierasz dzięki procentowi składanemu i ile więcej zostanie Ci w kieszeni na IKE lub IKZE. Bezpłatna konsultacja.">
+<meta property="og:title" content="Kalkulator oszczędzania i procentu składanego (IKE, IKZE) | Podolak Finanse">
+<meta property="og:description" content="Zobacz, ile uzbierasz dzięki procentowi składanemu i ile więcej zostanie Ci w kieszeni na IKE lub IKZE. Bezpłatny kalkulator oszczędzania.">
 <meta property="og:url" content="https://podolakfinanse.com/kalkulator-oszczedzania/">
 <meta property="og:image" content="https://podolakfinanse.com/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -41,11 +41,13 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .pf-call:hover .pf-call-ring{background:#D9B877;border-color:#D9B877 !important;box-shadow:0 0 24px rgba(217,184,119,.55)}
 input[type=range]{accent-color:#D9B877}
 @media (prefers-reduced-motion: reduce){.pf-card,.pf-btn{transition:none}}
-@media (max-width: 760px){.pf-links{display:none !important}.pf-h1{font-size:38px !important}.pf-h2{font-size:30px !important}.pf-big{font-size:40px !important}}
+@media (max-width: 760px){.pf-links{display:none !important}.pf-h1{font-size:38px !important}.pf-h2{font-size:30px !important}.pf-big{font-size:34px !important}}
 .pf-soc{transition:background .25s,border-color .25s,color .25s,box-shadow .25s}
 .pf-soc:hover{background:#D9B877;border-color:#D9B877 !important;color:#05060C !important;box-shadow:0 0 20px rgba(217,184,119,.45)}
 @media (max-width: 760px){[style*="padding: 40px;"]{padding:24px !important}[style*="padding: 36px;"]{padding:22px !important}.pf-vtitle{display:none !important}.pf-line{display:none !important}}
+.pf-dd-m{visibility:hidden;opacity:0;transition:opacity .2s,visibility .2s}.pf-dd:hover .pf-dd-m,.pf-dd:focus-within .pf-dd-m{visibility:visible;opacity:1}.pf-dd-i{transition:background .2s}.pf-dd-i:hover{background:rgba(217,184,119,0.08)}.pf-dd-i:hover .pf-dd-n{color:#E9D3A3 !important}
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Strona główna","item":"https://podolakfinanse.com/"},{"@type":"ListItem","position":2,"name":"Kalkulator oszczędzania","item":"https://podolakfinanse.com/kalkulator-oszczedzania/"}]},{"@type":"WebApplication","name":"Kalkulator oszczędzania","url":"https://podolakfinanse.com/kalkulator-oszczedzania/","applicationCategory":"FinanceApplication","operatingSystem":"Any","inLanguage":"pl-PL","description":"Zobacz, ile uzbierasz dzięki procentowi składanemu i ile więcej zostanie Ci w kieszeni na IKE lub IKZE. Bezpłatny kalkulator oszczędzania.","offers":{"@type":"Offer","price":"0","priceCurrency":"PLN"},"provider":{"@id":"https://podolakfinanse.com/#firma","@type":"FinancialService","name":"Podolak Finanse – Hubert Podolak","url":"https://podolakfinanse.com/"}}]}</script>
 <script src="/assets/consent.js" defer></script>
 </head>
 <body>
@@ -61,10 +63,18 @@ input[type=range]{accent-color:#D9B877}
     <a href="/" aria-label="Podolak Finanse – strona główna" style="display: flex; align-items: center; text-decoration: none">
       <img src="/assets/logo-podolak-finanse.png" alt="Podolak Finanse" width="240" height="60" style="display: block; height: 60px; width: auto">
     </a>
-    <nav class="pf-links" style="display: flex; gap: 30px; font-size: 14px">
+    <nav class="pf-links" style="display: flex; align-items: center; gap: 30px; font-size: 14px">
       <a href="/" style="color: #98A1B8; text-decoration: none">Strona główna</a>
-      <a href="/kalkulator-zdolnosci-kredytowej/" style="color: #98A1B8; text-decoration: none">Zdolność kredytowa</a>
-      <a href="/kalkulator-oszczedzania/" aria-current="page" style="color: #FFFFFF; text-decoration: none; font-weight: 600">Oszczędzanie</a>
+      <div class="pf-dd" style="position: relative">
+        <a href="/#kalkulatory" aria-haspopup="true" style="color: #FFFFFF; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 6px">Kalkulatory <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></a>
+        <div class="pf-dd-m" style="position: absolute; top: 100%; left: 50%; transform: translateX(-50%); padding-top: 14px; width: 300px; z-index: 50">
+          <div style="border-radius: 16px; border: 1px solid rgba(201,216,255,0.16); background: #0B0F1C; box-shadow: 0 24px 60px rgba(0,0,0,0.55); padding: 8px; display: flex; flex-direction: column">
+          <a href="/kalkulator-zdolnosci-kredytowej/" class="pf-dd-i" style="display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border-radius: 10px; text-decoration: none"><span class="pf-dd-n" style="color: #FFFFFF; font-weight: 600">Zdolność kredytowa</span><span style="color: #6E7790; font-size: 13px">Ile możesz pożyczyć na mieszkanie</span></a>
+          <a href="/kalkulator-nadplat/" class="pf-dd-i" style="display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border-radius: 10px; text-decoration: none"><span class="pf-dd-n" style="color: #FFFFFF; font-weight: 600">Nadpłata kredytu</span><span style="color: #6E7790; font-size: 13px">Ile zaoszczędzisz na odsetkach</span></a>
+          <a href="/kalkulator-oszczedzania/" class="pf-dd-i" aria-current="page" style="display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border-radius: 10px; text-decoration: none"><span class="pf-dd-n" style="color: #E9D3A3; font-weight: 600">Oszczędzanie</span><span style="color: #6E7790; font-size: 13px">Ile uzbierasz przez lata</span></a>
+          </div>
+        </div>
+      </div>
       <a href="#faq" style="color: #98A1B8; text-decoration: none">FAQ</a>
     </nav>
     <div style="display: flex; align-items: center; gap: 14px">
@@ -148,7 +158,7 @@ input[type=range]{accent-color:#D9B877}
       <div style="padding: 40px; border-left: 1px solid rgba(201,216,255,0.1); background: radial-gradient(ellipse at 50% 0%, rgba(150,120,60,0.18), rgba(5,6,12,0) 70%); display: flex; flex-direction: column; gap: 22px; min-width: 0">
         <div style="display: flex; flex-direction: column; gap: 4px">
           <span style="font-size: 13px; color: #98A1B8">Po {{yearsLabel}} uzbierasz</span>
-          <span class="pf-big" style="font-family: 'Sora', sans-serif; font-weight: 600; font-size: 54px; line-height: 1.05; letter-spacing: -0.02em; color: #FFFFFF; font-variant-numeric: tabular-nums">{{totalLabel}}</span>
+          <span class="pf-big" style="font-family: 'Sora', sans-serif; font-weight: 600; font-size: 44px; line-height: 1.05; letter-spacing: -0.02em; color: #FFFFFF; font-variant-numeric: tabular-nums">{{totalLabel}}</span>
         </div>
         <div style="display: flex; flex-direction: column; gap: 10px">
           <div style="display: flex; height: 12px; border-radius: 99px; overflow: hidden; background: rgba(201,216,255,0.08)">
@@ -252,12 +262,12 @@ input[type=range]{accent-color:#D9B877}
     <div style="display: flex; flex-direction: column; gap: 10px; min-width: 0">
       <sc-for list="{{faq}}" as="q" hint-placeholder-count="5">
         <div style="border-radius: 14px; border: 1px solid rgba(201,216,255,0.12); background: rgba(255,255,255,0.02)">
-          <button type="button" onClick="{{q.toggle}}" aria-expanded="{{q.open}}" style="width: 100%; min-height: 60px; padding: 16px 22px; display: flex; justify-content: space-between; align-items: center; gap: 16px; border: 0; background: transparent; color: #FFFFFF; font: inherit; font-size: 16px; font-weight: 600; text-align: left; cursor: pointer">
+          <button type="button" onClick="{{q.toggle}}" aria-expanded="{{q.open}}" style="width: 100%; min-height: 48px; padding: 12px 18px; display: flex; justify-content: space-between; align-items: center; gap: 14px; border: 0; background: transparent; color: #FFFFFF; font: inherit; font-size: 15px; font-weight: 600; text-align: left; cursor: pointer">
             <span>{{q.question}}</span>
-            <span style="color: #D9B877; font-size: 20px; line-height: 1">{{q.sign}}</span>
+            <span style="color: #D9B877; font-size: 18px; line-height: 1">{{q.sign}}</span>
           </button>
           <sc-if value="{{q.open}}" hint-placeholder-val="{{ false }}">
-            <p style="margin: 0; padding: 0 22px 20px; color: #98A1B8">{{q.answer}}</p>
+            <p style="margin: 0; padding: 0 18px 16px; color: #98A1B8; font-size: 14px">{{q.answer}}</p>
           </sc-if>
         </div>
       </sc-for>

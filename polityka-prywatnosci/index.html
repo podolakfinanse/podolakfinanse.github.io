@@ -39,6 +39,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #C9D8FF;outline-offset:3p
 @media (max-width: 760px){.pf-links{display:none !important}.pf-h1{font-size:38px !important}}
 .pf-soc{transition:background .25s,border-color .25s,color .25s,box-shadow .25s}
 .pf-soc:hover{background:#D9B877;border-color:#D9B877 !important;color:#05060C !important;box-shadow:0 0 20px rgba(217,184,119,.45)}
+.pf-dd-m{visibility:hidden;opacity:0;transition:opacity .2s,visibility .2s}.pf-dd:hover .pf-dd-m,.pf-dd:focus-within .pf-dd-m{visibility:visible;opacity:1}.pf-dd-i{transition:background .2s}.pf-dd-i:hover{background:rgba(217,184,119,0.08)}.pf-dd-i:hover .pf-dd-n{color:#E9D3A3 !important}
 </style>
 <script src="/assets/consent.js" defer></script>
 </head>
@@ -54,10 +55,18 @@ a:focus-visible,button:focus-visible{outline:2px solid #C9D8FF;outline-offset:3p
     <a href="/" aria-label="Podolak Finanse – strona główna" style="display: flex; align-items: center; text-decoration: none">
       <img src="/assets/logo-podolak-finanse.png" alt="Podolak Finanse" width="240" height="60" style="display: block; height: 60px; width: auto">
     </a>
-    <nav class="pf-links" style="display: flex; gap: 30px; font-size: 14px">
+    <nav class="pf-links" style="display: flex; align-items: center; gap: 30px; font-size: 14px">
       <a href="/" style="color: #98A1B8; text-decoration: none">Strona główna</a>
-      <a href="/kalkulator-zdolnosci-kredytowej/" style="color: #98A1B8; text-decoration: none">Zdolność kredytowa</a>
-      <a href="/kalkulator-oszczedzania/" style="color: #98A1B8; text-decoration: none">Oszczędzanie</a>
+      <div class="pf-dd" style="position: relative">
+        <a href="/#kalkulatory" aria-haspopup="true" style="color: #98A1B8; text-decoration: none; display: inline-flex; align-items: center; gap: 6px">Kalkulatory <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></a>
+        <div class="pf-dd-m" style="position: absolute; top: 100%; left: 50%; transform: translateX(-50%); padding-top: 14px; width: 300px; z-index: 50">
+          <div style="border-radius: 16px; border: 1px solid rgba(201,216,255,0.16); background: #0B0F1C; box-shadow: 0 24px 60px rgba(0,0,0,0.55); padding: 8px; display: flex; flex-direction: column">
+          <a href="/kalkulator-zdolnosci-kredytowej/" class="pf-dd-i" style="display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border-radius: 10px; text-decoration: none"><span class="pf-dd-n" style="color: #FFFFFF; font-weight: 600">Zdolność kredytowa</span><span style="color: #6E7790; font-size: 13px">Ile możesz pożyczyć na mieszkanie</span></a>
+          <a href="/kalkulator-nadplat/" class="pf-dd-i" style="display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border-radius: 10px; text-decoration: none"><span class="pf-dd-n" style="color: #FFFFFF; font-weight: 600">Nadpłata kredytu</span><span style="color: #6E7790; font-size: 13px">Ile zaoszczędzisz na odsetkach</span></a>
+          <a href="/kalkulator-oszczedzania/" class="pf-dd-i" style="display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border-radius: 10px; text-decoration: none"><span class="pf-dd-n" style="color: #FFFFFF; font-weight: 600">Oszczędzanie</span><span style="color: #6E7790; font-size: 13px">Ile uzbierasz przez lata</span></a>
+          </div>
+        </div>
+      </div>
     </nav>
     <div style="display: flex; align-items: center; gap: 14px">
       <a href="tel:+48537045190" class="pf-call" aria-label="Zadzwoń: +48 537 045 190" title="Zadzwoń: +48 537 045 190" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; color: #C9D8FF; text-decoration: none">
