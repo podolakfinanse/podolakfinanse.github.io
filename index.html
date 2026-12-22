@@ -787,7 +787,7 @@ class Component extends DCLogic {
     const yearsWord = (y) => y === 1 ? 'rok' : (y % 10 >= 2 && y % 10 <= 4 && (y % 100 < 10 || y % 100 >= 20)) ? 'lata' : 'lat';
     const peopleWord = (p) => p === 1 ? 'osoba' : (p >= 2 && p <= 4) ? 'osoby' : 'osób';
 
-    const topicNames = ['Kredyt hipoteczny', 'Kredyt gotówkowy', 'Oszczędności', 'Ubezpieczenie na życie', 'Ubezpieczenie domu lub auta', 'Jeszcze nie wiem'];
+    const topicNames = ['Kredyt hipoteczny', 'Kredyt gotówkowy', 'Oszczędności', 'Ubezpieczenie na życie', 'Ubezpieczenie domu lub auta'];
     const topics = topicNames.map((t) => {
       const on = s.fTopic === t;
       return {
